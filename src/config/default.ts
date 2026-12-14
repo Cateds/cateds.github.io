@@ -32,7 +32,7 @@ export const siteConfig: SiteConfig = {
           id: "rtcs",
           name: "Real-Time Compute System with Computer Arch",
           description: "实时计算系统与计算机体系结构",
-          url: "",
+          url: "https://cateds.github.io/RTComSys-ComputerArch.md/",
           color: "#527b6d",
         },
       ],
