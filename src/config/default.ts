@@ -35,6 +35,13 @@ export const siteConfig: SiteConfig = {
           url: "https://cateds.github.io/RTComSys-ComputerArch.md/",
           color: "#527b6d",
         },
+        {
+          id: "dip",
+          name: "Digital Image Processing",
+          description: "数字图像处理",
+          url: "https://cateds.github.io/DigitalImageProcessing.md/",
+          color: "#527c7a",
+        },
       ],
     },
     {
